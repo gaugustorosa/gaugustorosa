@@ -11,6 +11,15 @@
 <a href="https://github.com/gaugustorosa">
   <img src="https://img.shields.io/badge/GitHub-gaugustorosa-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+<a href="mailto:gaugustorosa@outlook.com">
+  <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/gabriel-augusto-rosa/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/>
+
 <img src="https://img.shields.io/badge/Full%20Stack-Developer-00D9FF?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Computer-Engineer-7B61FF?style=for-the-badge" />
 
@@ -45,9 +54,13 @@ I'm passionate about technology, problem-solving and building efficient, scalabl
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 
+<br/><br/>
+
 ### 🐳 Infrastructure & DevOps
 
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+
+<br/><br/>
 
 ### 🗄️ Databases
 
@@ -60,25 +73,6 @@ I'm passionate about technology, problem-solving and building efficient, scalabl
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=gaugustorosa&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaugustorosa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/><br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=gaugustorosa&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gaugustorosa&theme=tokyo-night&hide_border=true" />
-
-</div>
-
-
 <div align="center">
 
 ### Thanks for visiting my profile! 🚀
@@ -88,9 +82,5 @@ I'm passionate about technology, problem-solving and building efficient, scalabl
 <br/><br/>
 
 **Building the future, one line of code at a time.**
-
-<a href="https://github.com/gaugustorosa">
-  <img src="https://img.shields.io/badge/Follow%20me%20on-GitHub-181717?style=for-the-badge&logo=github" />
-</a>
 
 </div>
